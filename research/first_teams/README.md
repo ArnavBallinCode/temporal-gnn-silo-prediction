@@ -27,3 +27,18 @@ python -m pytest -q
 ```
 
 See results.csv for individual average precision values. Related work on predicting higher-order closure: [Benson et al.](https://arxiv.org/abs/1802.06916).
+
+## Suggest five collaborators for a known pair
+
+Run `python research/first_teams/recommend.py /path/to/coauth-DBLP --pair AUTHOR_A AUTHOR_B --year 1996` with integer IDs from the archive's node-labels file. The two authors must have published together during the preceding five years. Each suggestion includes the candidate ID and the number of papers with each author. The list excludes anyone who had already published with both on the same paper. A candidate must have worked with at least one of the two. The primary ranking favors the stronger minimum of the two publication counts, then their sum. The comparator uses only the sum. Both break ties by author ID; sensitivity to this choice is untested.
+
+Omit the pair argument to reproduce the evaluation. A hit means at least one of five suggestions appeared on a joint paper with both authors in the next two years. Only pairs with more than five candidates enter the evaluation. The same paper can count for several pairs, and pairs can recur across periods.
+
+| Start year | Eligible pairs | Pairs with any future match in pool | Hits by total count | Hits favoring ties to both |
+|---|---:|---:|---:|---:|
+| 1990 | 26,136 | 1,026 | 672 | 677 |
+| 1992 | 41,813 | 1,832 | 1,197 | 1,205 |
+| 1994 | 68,326 | 3,235 | 2,040 | 2,053 |
+| 1996 | 108,224 | 4,758 | 2,916 | 2,943 |
+
+Across these pair-periods the primary ranking hit 6,878 times in 244,499 lists (2.81%). Among the 10,851 lists with any eligible future coauthor, the corresponding share was 63.4%. This conditional group is only identifiable after the forecast date. Historical coauthorship measures observed behavior; whether a user wants to contact a suggested person requires separate user evaluation.
