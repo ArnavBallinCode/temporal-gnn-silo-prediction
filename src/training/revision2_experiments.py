@@ -64,6 +64,7 @@ from src.training.revision_experiments import build_pipeline as build_base_pipel
 from src.training.trainer import build_two_stage_targets
 
 OUT_DIR = Path(os.environ.get("TGNN_OUT_DIR", "outputs/revision2"))
+WINDOW_DAYS = float(os.environ.get("TGNN_WINDOW_DAYS", "30"))
 MIN_ORIGIN = int(os.environ.get("TGNN_MIN_ORIGIN", "16"))
 TAU = 0.5
 TOP_K = 30
@@ -107,7 +108,7 @@ _BASE = {}
 
 def base_pipeline():
     if "pl" not in _BASE:
-        _BASE["pl"] = build_base_pipeline(window_days=30.0, stride_days=None, top_k=TOP_K, tau=TAU)
+        _BASE["pl"] = build_base_pipeline(window_days=WINDOW_DAYS, stride_days=None, top_k=TOP_K, tau=TAU)
     return _BASE["pl"]
 
 
