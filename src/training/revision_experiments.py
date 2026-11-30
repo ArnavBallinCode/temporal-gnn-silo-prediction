@@ -37,6 +37,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import os
 import multiprocessing as mp
 import sys
 import time
@@ -90,8 +91,8 @@ def _cached_adj(num_nodes, edge_index, edge_weights=None, add_self_loops=True):
 
 gnn_module.build_dense_normalized_adjacency = _cached_adj
 
-DATA_DIR = "Dataset/email-Enron"
-OUT_DIR = Path("outputs/revision")
+DATA_DIR = os.environ.get("TGNN_DATA_DIR", "Dataset/email-Enron")
+OUT_DIR = Path(os.environ.get("TGNN_OUT_DIR", "outputs/revision"))
 HIDDEN = 16
 EPOCHS = 35
 LR = 0.01
