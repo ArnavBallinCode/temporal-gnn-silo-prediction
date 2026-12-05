@@ -31,6 +31,7 @@ import argparse
 import json
 import math
 import multiprocessing as mp
+import os
 import sys
 import time
 from dataclasses import dataclass, field
@@ -62,7 +63,9 @@ from src.models.gnn import build_dense_normalized_adjacency
 from src.training.revision_experiments import build_pipeline as build_base_pipeline
 from src.training.trainer import build_two_stage_targets
 
-OUT_DIR = Path("outputs/revision2")
+OUT_DIR = Path(os.environ.get("TGNN_OUT_DIR", "outputs/revision2"))
+WINDOW_DAYS = float(os.environ.get("TGNN_WINDOW_DAYS", "30"))
+MIN_ORIGIN = int(os.environ.get("TGNN_MIN_ORIGIN", "16"))
 TAU = 0.5
 TOP_K = 30
 CONSTRUCTIONS = ["clique", "clique_multi", "clique_w2", "cpm3", "louvain"]
@@ -105,7 +108,7 @@ _BASE = {}
 
 def base_pipeline():
     if "pl" not in _BASE:
-        _BASE["pl"] = build_base_pipeline(window_days=30.0, stride_days=None, top_k=TOP_K, tau=TAU)
+        _BASE["pl"] = build_base_pipeline(window_days=WINDOW_DAYS, stride_days=None, top_k=TOP_K, tau=TAU)
     return _BASE["pl"]
 
 
@@ -626,7 +629,7 @@ def auroc_ci(y, p, blk, B=2000, seed=0):
 # ---------------------------------------------------------------------------
 # Experiments
 # ---------------------------------------------------------------------------
-def origins_for(d: Data, min_origin=16):
+def origins_for(d: Data, min_origin=MIN_ORIGIN):
     return [k for k in d.valid if k >= min_origin and d.snaps[k].p is not None and d.snaps[k].p.sum() >= 1]
 
 
