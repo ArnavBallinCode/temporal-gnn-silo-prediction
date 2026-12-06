@@ -6,14 +6,14 @@ Mean rolling-origin AUROC (first test window 10; block-bootstrap 95% interval on
 
 | Dataset | Survival rate | Origins | Hazard-2 | Rich | Rich − Hazard-2 | Rich trained on the other five |
 |---|---:|---:|---:|---:|---|---:|
-| Enron | 0.68 | 27 | .722 | .695 | −.027 [−.061, +.003] | .747 |
+| Enron | 0.68 | 20 | .722 | .695 | −.027 [−.061, +.003] | .747 |
 | email-Eu | 0.77 | 7 | .783 | .825 | +.042 [+.027, +.059] | .800 |
 | Congress bills | 0.24 | 19 | .685 | .796 | +.111 [+.102, +.120] | .777 |
 | Math Stack Exchange | 0.09 | 20 | .650 | .873 | +.223 [+.203, +.240] | .811 |
 | Ask Ubuntu | 0.04 | 20 | .619 | .880 | +.261 [+.228, +.292] | .866 |
 | DBLP | 0.23 | 13 | .622 | .710 | +.088 [+.084, +.094] | .634 |
 
-Origin counts are from the run; Enron has only 1,001 labelled groups in total.
+Enron has only 1,001 labelled groups in total.
 
 ## Verdict under the pre-registered rule
 
@@ -31,4 +31,4 @@ Survival of a small group depends more on who its members are (how busy) and how
 
 ## Limits
 
-Dependent windows, 7 to 27 origins per dataset, one run of the transfer model per target, exact member sets as group identity, and Jaccard 0.5 as the survival definition.
+Dependent windows, 7 to 20 origins per dataset, one run of the transfer model per target, exact member sets as group identity, and Jaccard 0.5 as the survival definition.
