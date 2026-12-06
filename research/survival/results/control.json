@@ -1,0 +1,702 @@
+{
+ "enron": {
+  "origins": 9,
+  "full": NaN,
+  "history": NaN,
+  "activity": NaN,
+  "act_minus_hist": NaN,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "perm_drop": NaN,
+  "per_origin": [
+   {
+    "origin": 20,
+    "full": NaN,
+    "history": NaN,
+    "activity": NaN,
+    "full_perm_activity": NaN
+   },
+   {
+    "origin": 22,
+    "full": NaN,
+    "history": NaN,
+    "activity": NaN,
+    "full_perm_activity": NaN
+   },
+   {
+    "origin": 23,
+    "full": NaN,
+    "history": NaN,
+    "activity": NaN,
+    "full_perm_activity": NaN
+   },
+   {
+    "origin": 24,
+    "full": NaN,
+    "history": NaN,
+    "activity": NaN,
+    "full_perm_activity": NaN
+   },
+   {
+    "origin": 25,
+    "full": NaN,
+    "history": NaN,
+    "activity": NaN,
+    "full_perm_activity": NaN
+   },
+   {
+    "origin": 27,
+    "full": NaN,
+    "history": NaN,
+    "activity": NaN,
+    "full_perm_activity": NaN
+   },
+   {
+    "origin": 28,
+    "full": NaN,
+    "history": NaN,
+    "activity": NaN,
+    "full_perm_activity": NaN
+   },
+   {
+    "origin": 34,
+    "full": NaN,
+    "history": NaN,
+    "activity": NaN,
+    "full_perm_activity": NaN
+   },
+   {
+    "origin": 35,
+    "full": NaN,
+    "history": NaN,
+    "activity": NaN,
+    "full_perm_activity": NaN
+   }
+  ]
+ },
+ "eu": {
+  "origins": 7,
+  "full": 0.8248461920961573,
+  "history": 0.7818418564690843,
+  "activity": 0.6715627570024508,
+  "act_minus_hist": -0.11027909946663346,
+  "ci": [
+   -0.12780349734783683,
+   -0.09473115249541211
+  ],
+  "perm_drop": 0.027545986724678593,
+  "per_origin": [
+   {
+    "origin": 10,
+    "full": 0.8453246495320048,
+    "history": 0.8267317181327917,
+    "activity": 0.6933888162338633,
+    "full_perm_activity": 0.8164438598554651
+   },
+   {
+    "origin": 11,
+    "full": 0.8662240146139684,
+    "history": 0.8259686154140398,
+    "activity": 0.6595909050013821,
+    "full_perm_activity": 0.8427285154900379
+   },
+   {
+    "origin": 12,
+    "full": 0.7665038365424994,
+    "history": 0.7271755011215588,
+    "activity": 0.6845174401719709,
+    "full_perm_activity": 0.7491964765996666
+   },
+   {
+    "origin": 13,
+    "full": 0.7193922711466572,
+    "history": 0.6969816489553331,
+    "activity": 0.603430374044409,
+    "full_perm_activity": 0.7030057337074881
+   },
+   {
+    "origin": 14,
+    "full": 0.8654288906040504,
+    "history": 0.7780221186823248,
+    "activity": 0.5963053477001807,
+    "full_perm_activity": 0.8182357125371281
+   },
+   {
+    "origin": 15,
+    "full": 0.87650549488528,
+    "history": 0.8304884716035001,
+    "activity": 0.7469899193712617,
+    "full_perm_activity": 0.8445245549959556
+   },
+   {
+    "origin": 16,
+    "full": 0.8345441873486402,
+    "history": 0.787524921374042,
+    "activity": 0.7167164964940884,
+    "full_perm_activity": 0.8069665844146088
+   }
+  ]
+ },
+ "congress": {
+  "origins": 19,
+  "full": 0.7633341038575445,
+  "history": 0.6691057776702045,
+  "activity": 0.6691400981063953,
+  "act_minus_hist": 3.432043619079398e-05,
+  "ci": [
+   -0.02205870303456184,
+   0.019817563209655567
+  ],
+  "perm_drop": 0.02593815107789627,
+  "per_origin": [
+   {
+    "origin": 10,
+    "full": 0.7373261060832991,
+    "history": 0.6883211443632918,
+    "activity": 0.5983566828419964,
+    "full_perm_activity": 0.7380809204918245
+   },
+   {
+    "origin": 11,
+    "full": 0.7874237000515905,
+    "history": 0.6836420173084704,
+    "activity": 0.6775831783413128,
+    "full_perm_activity": 0.7690911915196476
+   },
+   {
+    "origin": 12,
+    "full": 0.7131079430622365,
+    "history": 0.6487069426810785,
+    "activity": 0.5991344491357198,
+    "full_perm_activity": 0.7005518694731203
+   },
+   {
+    "origin": 13,
+    "full": 0.7627044323259369,
+    "history": 0.6471237530103642,
+    "activity": 0.6446333208377626,
+    "full_perm_activity": 0.7377659898528572
+   },
+   {
+    "origin": 14,
+    "full": 0.7220663706182178,
+    "history": 0.6709611295749449,
+    "activity": 0.6155687144371649,
+    "full_perm_activity": 0.7085804192156608
+   },
+   {
+    "origin": 15,
+    "full": 0.7794956761544863,
+    "history": 0.6651879435809745,
+    "activity": 0.638528769973172,
+    "full_perm_activity": 0.7660500165019324
+   },
+   {
+    "origin": 16,
+    "full": 0.7815108315569881,
+    "history": 0.6727589396147211,
+    "activity": 0.682606025313326,
+    "full_perm_activity": 0.7519517510949126
+   },
+   {
+    "origin": 17,
+    "full": 0.791598500869585,
+    "history": 0.6678951460288967,
+    "activity": 0.6627527600012478,
+    "full_perm_activity": 0.7529415679383824
+   },
+   {
+    "origin": 18,
+    "full": 0.810926539153463,
+    "history": 0.6937866970313045,
+    "activity": 0.7094296936050413,
+    "full_perm_activity": 0.7888959674065366
+   },
+   {
+    "origin": 19,
+    "full": 0.7483271840375292,
+    "history": 0.6553841093346364,
+    "activity": 0.666024598997548,
+    "full_perm_activity": 0.7049357569224568
+   },
+   {
+    "origin": 20,
+    "full": 0.7943115480441183,
+    "history": 0.6713263173391792,
+    "activity": 0.7380120192895037,
+    "full_perm_activity": 0.7622223270566184
+   },
+   {
+    "origin": 21,
+    "full": 0.7037217855489033,
+    "history": 0.661184079396298,
+    "activity": 0.6281423813041466,
+    "full_perm_activity": 0.6894103298640872
+   },
+   {
+    "origin": 22,
+    "full": 0.7276796293195099,
+    "history": 0.6441522251427462,
+    "activity": 0.6986806903667049,
+    "full_perm_activity": 0.6994106020650177
+   },
+   {
+    "origin": 23,
+    "full": 0.7382528139729096,
+    "history": 0.6567739448023083,
+    "activity": 0.6663940149596812,
+    "full_perm_activity": 0.7250767866339963
+   },
+   {
+    "origin": 24,
+    "full": 0.8118987486148079,
+    "history": 0.7029634179888695,
+    "activity": 0.7192779697223494,
+    "full_perm_activity": 0.766687185774933
+   },
+   {
+    "origin": 25,
+    "full": 0.7705180756513131,
+    "history": 0.6714297122357715,
+    "activity": 0.6962736410353616,
+    "full_perm_activity": 0.742063777265292
+   },
+   {
+    "origin": 26,
+    "full": 0.7839640164247288,
+    "history": 0.6486687439947765,
+    "activity": 0.7264965694120129,
+    "full_perm_activity": 0.7369622879917981
+   },
+   {
+    "origin": 27,
+    "full": 0.7617010631306438,
+    "history": 0.6830207758677052,
+    "activity": 0.6714223057460919,
+    "full_perm_activity": 0.7308789126682608
+   },
+   {
+    "origin": 28,
+    "full": 0.7768130086730785,
+    "history": 0.6797227364375487,
+    "activity": 0.6743440787013677,
+    "full_perm_activity": 0.7389654430759817
+   }
+  ]
+ },
+ "mathsx": {
+  "origins": 20,
+  "full": 0.8454982668061554,
+  "history": 0.5726358031899977,
+  "activity": 0.8188006193347172,
+  "act_minus_hist": 0.2461648161447194,
+  "ci": [
+   0.2167868195449299,
+   0.27491607740147006
+  ],
+  "perm_drop": 0.13585581303089808,
+  "per_origin": [
+   {
+    "origin": 10,
+    "full": 0.7970012768914132,
+    "history": 0.5805464189275461,
+    "activity": 0.7586312006369731,
+    "full_perm_activity": 0.5713167490601784
+   },
+   {
+    "origin": 11,
+    "full": 0.8364911576687062,
+    "history": 0.6121493419871661,
+    "activity": 0.7770047480510343,
+    "full_perm_activity": 0.6462894593258594
+   },
+   {
+    "origin": 12,
+    "full": 0.8788208352481605,
+    "history": 0.60476535262711,
+    "activity": 0.8116838859123066,
+    "full_perm_activity": 0.8318878523488539
+   },
+   {
+    "origin": 13,
+    "full": 0.7872823963064238,
+    "history": 0.5497083407123036,
+    "activity": 0.7811508235623151,
+    "full_perm_activity": 0.7092405335378039
+   },
+   {
+    "origin": 14,
+    "full": 0.8990582531949114,
+    "history": 0.5692074505572045,
+    "activity": 0.8709105061827885,
+    "full_perm_activity": 0.7322198488794246
+   },
+   {
+    "origin": 15,
+    "full": 0.8741369233555449,
+    "history": 0.6036296023024309,
+    "activity": 0.8355948250249257,
+    "full_perm_activity": 0.7203466745079018
+   },
+   {
+    "origin": 16,
+    "full": 0.8756271154269362,
+    "history": 0.5726325356316175,
+    "activity": 0.8586130643769674,
+    "full_perm_activity": 0.7064200999934582
+   },
+   {
+    "origin": 17,
+    "full": 0.8565877439844145,
+    "history": 0.5607543815956119,
+    "activity": 0.8471729753026271,
+    "full_perm_activity": 0.7110263036566853
+   },
+   {
+    "origin": 18,
+    "full": 0.8255799789607595,
+    "history": 0.5357447017575804,
+    "activity": 0.8449103683691627,
+    "full_perm_activity": 0.6226606438469668
+   },
+   {
+    "origin": 19,
+    "full": 0.8613283088526756,
+    "history": 0.5399127204557462,
+    "activity": 0.8701712858779959,
+    "full_perm_activity": 0.6917355548220131
+   },
+   {
+    "origin": 20,
+    "full": 0.7881433290390221,
+    "history": 0.5387615215800255,
+    "activity": 0.801406398190009,
+    "full_perm_activity": 0.6495542662457116
+   },
+   {
+    "origin": 21,
+    "full": 0.9050160808199602,
+    "history": 0.6016290193958689,
+    "activity": 0.8838646081966856,
+    "full_perm_activity": 0.7717828525210686
+   },
+   {
+    "origin": 22,
+    "full": 0.8420430244416678,
+    "history": 0.526686976813339,
+    "activity": 0.796877169441745,
+    "full_perm_activity": 0.646019479367585
+   },
+   {
+    "origin": 23,
+    "full": 0.7561542599465936,
+    "history": 0.5375474018739597,
+    "activity": 0.7319747934939348,
+    "full_perm_activity": 0.678586577343026
+   },
+   {
+    "origin": 24,
+    "full": 0.8606711701886152,
+    "history": 0.5686380219366151,
+    "activity": 0.8185387771118007,
+    "full_perm_activity": 0.8007352888271834
+   },
+   {
+    "origin": 25,
+    "full": 0.8338326921070736,
+    "history": 0.668227836959462,
+    "activity": 0.8088086437152922,
+    "full_perm_activity": 0.7651573020212309
+   },
+   {
+    "origin": 26,
+    "full": 0.8457252197092759,
+    "history": 0.5359969497422211,
+    "activity": 0.8428898310545251,
+    "full_perm_activity": 0.6490439009264969
+   },
+   {
+    "origin": 27,
+    "full": 0.8437537585760464,
+    "history": 0.550804754037309,
+    "activity": 0.7590359824467233,
+    "full_perm_activity": 0.7721132524570805
+   },
+   {
+    "origin": 28,
+    "full": 0.8972135445987516,
+    "history": 0.6227369317168404,
+    "activity": 0.857971880411815,
+    "full_perm_activity": 0.8070699820413597
+   },
+   {
+    "origin": 29,
+    "full": NaN,
+    "history": NaN,
+    "activity": NaN,
+    "full_perm_activity": NaN
+   }
+  ]
+ },
+ "askubuntu": {
+  "origins": 20,
+  "full": 0.8592884940074834,
+  "history": 0.6009789672769397,
+  "activity": 0.8472438381990505,
+  "act_minus_hist": 0.2462648709221108,
+  "ci": [
+   0.20824586967190759,
+   0.2840740525807472
+  ],
+  "perm_drop": 0.27350402656736844,
+  "per_origin": [
+   {
+    "origin": 10,
+    "full": 0.7116104868913857,
+    "history": 0.49625468164794007,
+    "activity": 0.6820640865584685,
+    "full_perm_activity": 0.4009571369121931
+   },
+   {
+    "origin": 11,
+    "full": 0.8491034482758621,
+    "history": 0.5159080459770115,
+    "activity": 0.8322068965517242,
+    "full_perm_activity": 0.5410114942528735
+   },
+   {
+    "origin": 12,
+    "full": 0.8586368977673327,
+    "history": 0.6390716803760282,
+    "activity": 0.8518997258127694,
+    "full_perm_activity": 0.5285742264003133
+   },
+   {
+    "origin": 13,
+    "full": 0.68296833330282,
+    "history": 0.5517055406040412,
+    "activity": 0.6804692944716013,
+    "full_perm_activity": 0.6489507088238347
+   },
+   {
+    "origin": 14,
+    "full": 0.8718554132788029,
+    "history": 0.5354608035661154,
+    "activity": 0.8580272760223099,
+    "full_perm_activity": 0.6835217012620975
+   },
+   {
+    "origin": 15,
+    "full": 0.8818724582390646,
+    "history": 0.5513429459994345,
+    "activity": 0.8845854442228488,
+    "full_perm_activity": 0.6331566962874376
+   },
+   {
+    "origin": 16,
+    "full": 0.9064565925031043,
+    "history": 0.5319641598711367,
+    "activity": 0.8984361891338636,
+    "full_perm_activity": 0.5334742776603242
+   },
+   {
+    "origin": 17,
+    "full": 0.9514678030303031,
+    "history": 0.6293600063131313,
+    "activity": 0.9428464330808081,
+    "full_perm_activity": 0.5350181502525253
+   },
+   {
+    "origin": 18,
+    "full": 0.7402040343148621,
+    "history": 0.5917381559625937,
+    "activity": 0.753381250483036,
+    "full_perm_activity": 0.4736069248009892
+   },
+   {
+    "origin": 19,
+    "full": 0.8594310956224016,
+    "history": 0.5268262411347517,
+    "activity": 0.8358284421618978,
+    "full_perm_activity": 0.5224523110785033
+   },
+   {
+    "origin": 20,
+    "full": 0.8843376809620077,
+    "history": 0.5406235055132887,
+    "activity": 0.8910916550952304,
+    "full_perm_activity": 0.6783650696794886
+   },
+   {
+    "origin": 21,
+    "full": 0.8931153924984627,
+    "history": 0.7544675593814761,
+    "activity": 0.8510071508278108,
+    "full_perm_activity": 0.7391054063901984
+   },
+   {
+    "origin": 22,
+    "full": 0.8987021882766564,
+    "history": 0.6920376432078559,
+    "activity": 0.8327908104503849,
+    "full_perm_activity": 0.7138552464084379
+   },
+   {
+    "origin": 23,
+    "full": 0.8963050663509446,
+    "history": 0.7207833851314687,
+    "activity": 0.8747965073257363,
+    "full_perm_activity": 0.646120073010705
+   },
+   {
+    "origin": 24,
+    "full": 0.8400426742532006,
+    "history": 0.588620199146515,
+    "activity": 0.8364509246088194,
+    "full_perm_activity": 0.5385135135135135
+   },
+   {
+    "origin": 25,
+    "full": 0.884059829059829,
+    "history": 0.5723931623931624,
+    "activity": 0.8718376068376068,
+    "full_perm_activity": 0.6633547008547008
+   },
+   {
+    "origin": 26,
+    "full": 0.8436618360045685,
+    "history": 0.5670251214598887,
+    "activity": 0.8615880423464513,
+    "full_perm_activity": 0.5326570784579195
+   },
+   {
+    "origin": 27,
+    "full": 0.9384905133928572,
+    "history": 0.8559430803571428,
+    "activity": 0.9182704722514006,
+    "full_perm_activity": 0.35670846463585437
+   },
+   {
+    "origin": 28,
+    "full": 0.9341596421177167,
+    "history": 0.5570744602188702,
+    "activity": 0.9400547175391896,
+    "full_perm_activity": 0.7605017006802721
+   },
+   {
+    "origin": 29,
+    "full": NaN,
+    "history": NaN,
+    "activity": NaN,
+    "full_perm_activity": NaN
+   }
+  ]
+ },
+ "dblp": {
+  "origins": 13,
+  "full": 0.7047356455071702,
+  "history": 0.6154565783228605,
+  "activity": 0.6944145215694317,
+  "act_minus_hist": 0.07895794324657104,
+  "ci": [
+   0.06779290596745136,
+   0.09180486662905332
+  ],
+  "perm_drop": 0.07178142037026922,
+  "per_origin": [
+   {
+    "origin": 10,
+    "full": 0.6836877443101381,
+    "history": 0.5661465461245488,
+    "activity": 0.6931342734632785,
+    "full_perm_activity": 0.6181310591913237
+   },
+   {
+    "origin": 11,
+    "full": 0.6933203306208204,
+    "history": 0.5997910301426901,
+    "activity": 0.6870864569120751,
+    "full_perm_activity": 0.5931209028885158
+   },
+   {
+    "origin": 12,
+    "full": 0.7084205956415697,
+    "history": 0.5925715989607305,
+    "activity": 0.6961034012097291,
+    "full_perm_activity": 0.6244472622678737
+   },
+   {
+    "origin": 13,
+    "full": 0.6751307571316129,
+    "history": 0.5891437043382668,
+    "activity": 0.6652347106941885,
+    "full_perm_activity": 0.5914800674523562
+   },
+   {
+    "origin": 14,
+    "full": 0.7005133278728017,
+    "history": 0.6070150565557352,
+    "activity": 0.6906867135998436,
+    "full_perm_activity": 0.6118133485029146
+   },
+   {
+    "origin": 15,
+    "full": 0.7125812047142879,
+    "history": 0.6137382794089664,
+    "activity": 0.7034856203072182,
+    "full_perm_activity": 0.6242010272435643
+   },
+   {
+    "origin": 16,
+    "full": 0.708255096282223,
+    "history": 0.6271431259959955,
+    "activity": 0.6962256595739595,
+    "full_perm_activity": 0.6372083364793036
+   },
+   {
+    "origin": 17,
+    "full": 0.7069447735874185,
+    "history": 0.6324169079524269,
+    "activity": 0.6940162837845224,
+    "full_perm_activity": 0.6429027979155795
+   },
+   {
+    "origin": 18,
+    "full": 0.7095828663858186,
+    "history": 0.6365179103507957,
+    "activity": 0.6906928086211952,
+    "full_perm_activity": 0.6499186736635483
+   },
+   {
+    "origin": 19,
+    "full": 0.7220919075269578,
+    "history": 0.6289234051987714,
+    "activity": 0.7085978137662307,
+    "full_perm_activity": 0.6638063319810152
+   },
+   {
+    "origin": 20,
+    "full": 0.7152443570188411,
+    "history": 0.6398384647161699,
+    "activity": 0.703874833924087,
+    "full_perm_activity": 0.6604593035496906
+   },
+   {
+    "origin": 21,
+    "full": 0.7115202480885687,
+    "history": 0.6292136828472064,
+    "activity": 0.6931069890803203,
+    "full_perm_activity": 0.6516739863810224
+   },
+   {
+    "origin": 22,
+    "full": 0.7142701824121547,
+    "history": 0.6384758056048836,
+    "activity": 0.7051432154659628,
+    "full_perm_activity": 0.6592418292630056
+   }
+  ]
+ }
+}
