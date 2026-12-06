@@ -13,7 +13,7 @@ monofontoptions: "Scale=0.8"
 
 # 1. The short answer
 
-**Do we have a new paper? No, not yet.**
+**Do we have a new paper? No, not yet. The closest candidate is group survival across datasets (sections 3.7 and 3.8), which needs one more confirming round.**
 
 **Do we have something for the paper already with the editor? Yes.** One result is solid enough to extend that paper: its main finding also holds on a second email archive (email-Eu). We also have one honest limit: the method does not work on DBLP publication data.
 
@@ -25,6 +25,8 @@ Everything else we tried either failed a test we set in advance, or already exis
 | Re-run the paper's experiments on DBLP | Method does not apply (groups do not last) | Yes, as a scope statement |
 | Missing-records test (hide 30% of past events) | Hurts Enron, not DBLP. Small and narrow | Maybe, as a side observation |
 | Explain the missing-records result (pre-registered) | All 3 predictions failed | No. Report as a failed hypothesis |
+| What predicts whether a small group survives, across six datasets | Member features beat group history in 5 of 6; transfer test missed our bar | Lead, not yet a result |
+| Does that survive a size control? | Only in 3 of 6 (forum and coauthor data), not in email or Congress | Exploratory pattern only |
 | Predict first-time teams on DBLP using timing | Did not meet our rule | No |
 | Collaborator recommender | Works a little, but already exists in the literature | No. Demo only |
 
@@ -166,6 +168,40 @@ For each step we give the question, how we tested it, what happened and what it 
 
 **Meaning.** DBLP neither confirms nor contradicts the email results. It shows the **scope** of the method: it applies where small groups keep coming back, such as email. A fair DBLP test would need a different group definition and shorter windows. That is a separate study.
 
+## 3.7 What predicts group survival, across six datasets
+
+**Question.** For a small group (3 to 8 people), what predicts that a similar group will still appear in the next period? We used Enron email, email-Eu, Congress bill cosponsors, Math Stack Exchange threads, Ask Ubuntu threads and DBLP. Our rules were written down first (`research/survival/PREREGISTRATION.md`).
+
+| Dataset | Share of groups that survive | AUROC: group's own history | AUROC: with member features | Trained on the other five |
+|---|---:|---:|---:|---:|
+| Enron | 0.68 | .72 | .70 | .75 |
+| email-Eu | 0.77 | .78 | .83 | .80 |
+| Congress | 0.24 | .69 | .80 | .78 |
+| Math SE | 0.09 | .65 | .87 | .81 |
+| Ask Ubuntu | 0.04 | .62 | .88 | .87 |
+| DBLP | 0.23 | .62 | .71 | .63 |
+
+- **Passed:** member features beat the group's own history by at least .02 on 5 of 6 datasets.
+- **Failed (as we worded it):** a model trained on the other five datasets was within .03 of the in-dataset model on only 3 of 6.
+- **What matters most** (not pre-registered): group size and how busy its members are. The group's own age and event count add little once those are known.
+
+## 3.8 Control: is the member signal just group size?
+
+We compared models inside groups of the same size. The rule was: the member-activity model must beat the history model by at least .02 on 4 of 6 datasets (`PREREGISTRATION_CONTROL.md`).
+
+| Dataset | History model | Activity model | Activity minus history |
+|---|---:|---:|---|
+| email-Eu | .782 | .672 | −.110 (history wins) |
+| Congress | .669 | .669 | 0.000 |
+| Math SE | .573 | .819 | +.246 |
+| Ask Ubuntu | .601 | .847 | +.246 |
+| DBLP | .615 | .694 | +.079 |
+| Enron | not testable: too few groups per size | | |
+
+**Result: the rule failed (3 of 6).** Where groups come from a large open population (forums, all of computer science), member activity predicts survival strongly, even within a size. In small closed organisations (email-Eu, Congress), the group's own history is as good or better.
+
+**Post-hoc idea, not tested:** the split may follow the size of the pool of people (about 1,000 to 1,700 people for email-Eu and Congress against 32,000 to 1.9 million for the other three). We noticed this after seeing the results, so it needs a fresh test.
+
 # 4. Do we have something to make a paper?
 
 ## 4.1 A new, separate paper: no
@@ -200,7 +236,7 @@ The paper's real strength is its message: *simple baselines are hard to beat, an
 
 1. Do not start a new preprint from the work in this report.
 2. If the editor asks for a revision, add the email-Eu replication and the DBLP scope note. The numbers are ready (section 3.5 and 3.6).
-3. If you want a new paper, the multi-dataset persistence study (4.3, point 3) is the most realistic one. The first step is to check which datasets exist. That costs little and tells us whether it is worth doing.
+3. If you want a new paper, the most realistic one is now **group survival across open and closed communities** (3.7 and 3.8). Write down in advance that member activity predicts survival in large open populations and group history in small closed ones, then test it on new datasets. If it holds, it is a real finding. If not, drop it. The older multi-dataset persistence idea (4.3, point 3) is the second choice.
 
 # 5. Caveats
 
